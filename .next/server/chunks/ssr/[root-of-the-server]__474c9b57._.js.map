@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 17, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/sharmila/OneDrive/Desktop/Node%20js%20Practice/Node%20CRUD%20API/frontend/src/app/page.js"],"sourcesContent":["import { Link } from \"net\";\n\nexport default function Home() {\n  return (\n    <>\n      <div className=\"min-h-screen bg-[#0F0F0F] text-white flex flex-col items-center justify-center\">\n        <h1 className=\"text-5xl md:text-7xl font-bold mb-6\">Build your CRUD</h1>\n        <Link href=\"/crud\" >Start Your CRUD Operation here </Link>\n      </div>\n    </>\n  );\n}\n"],"names":[],"mappings":";;;;;AAAA;;;AAEe,SAAS;IACtB,qBACE;kBACE,cAAA,0PAAC;YAAI,WAAU;;8BACb,0PAAC;oBAAG,WAAU;8BAAsC;;;;;;8BACpD,0PAAC,uGAAI;oBAAC,MAAK;8BAAS;;;;;;;;;;;;;AAI5B","debugId":null}}]
+}

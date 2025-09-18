@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 11, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/sharmila/OneDrive/Desktop/Node%20js%20Practice/Node%20CRUD%20API/frontend/src/app/page.js"],"sourcesContent":["\"use cleint\"\nimport Link from \"next/link\";\nimport { motion } from \"framer-motion\";\nexport default function Home() {\n  return (\n    <>\n      <div className=\"min-h-screen bg-[#0F0F0F] text-white flex flex-col items-center justify-center\">\n        <motion.h1 initial={{ opacity: 0, y: -40 }} animate={{ opacity: 1, y: 0 }} className=\"text-5xl md:text-7xl font-bold mb-6\">Build your CRUD</motion.h1 >\n        <Link href=\"/crud\" className=\"bg-gradient-to-r from-purple-500 to-pink-500 px-6 text-lg font-semibold hover:shadow-xl py-4 rounded-md\">Start your CRUD Operation here🚀</Link>\n      </div>\n    </>\n  );\n}\n"],"names":[],"mappings":";;;;;AACA;AACA;AAFA;;;;AAGe,SAAS;IACtB,qBACE;kBACE,cAAA,0PAAC;YAAI,WAAU;;8BACb,0PAAC,8KAAM,CAAC,EAAE;oBAAC,SAAS;wBAAE,SAAS;wBAAG,GAAG,CAAC;oBAAG;oBAAG,SAAS;wBAAE,SAAS;wBAAG,GAAG;oBAAE;oBAAG,WAAU;8BAAsC;;;;;;8BAC3H,0PAAC,mLAAI;oBAAC,MAAK;oBAAQ,WAAU;8BAA0G;;;;;;;;;;;;;AAI/I","debugId":null}}]
+}
